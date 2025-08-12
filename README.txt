@@ -1,0 +1,1 @@
+ColorPay demo. Upload all files to /htdocs on InfinityFree. Admin at admin.php?key=admin123

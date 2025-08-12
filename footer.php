@@ -1,0 +1,1 @@
+</main><footer class='text-center text-xs text-gray-600 py-4'>&copy; ColorPay Demo</footer></body></html>
